@@ -1,0 +1,55 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---- Claude Code 本机配置(含绝对路径,不该公开)----
+.claude/
+
+# ---- 日志(可能很大)----
+*.log
+
+# ---- 模型权重 / 二进制(超过 100MB 会被 GitHub 拒)----
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+
+# ---- HF / 数据集缓存 ----
+.cache/
+huggingface/
+~/.cache/
+datasets/
+*.arrow
+
+# ---- 临时 / 系统 ----
+*.tmp
+*.bak
+*~
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# 注意:results/*.csv 和 results/*.json 故意不忽略 —— 它们是论文表格的原始数据

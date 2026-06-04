@@ -1,0 +1,14 @@
+{
+  "model": "EleutherAI/pythia-70m",
+  "dataset": "wikitext/wikitext-2-raw-v1/test",
+  "max_tokens": 50000,
+  "ppl_full": 46.81684875488281,
+  "ppl_cle": 58.487823486328125,
+  "cle_cfg": {
+    "window": 1024,
+    "budget_ratio": 0.5,
+    "n_sink": 16
+  },
+  "delta_abs": 11.670974731445312,
+  "delta_pct": 24.92900535136525
+}
