@@ -34,14 +34,3 @@ bash scripts/run_wikitext_bench.sh # full benchmark (a few minutes)
 
 CSV/JSON outputs of all runs we report are committed under each project's
 `results/` for direct inspection.
-
-## Citation
-
-```bibtex
-@misc{sun2025pldkv,
-  title  = {Speculative Decoding Meets KV Cache Compression: A Tale of Two Truncations},
-  author = {Sun, Kangwei and Zhao, Yihan and Zhao, Bo},
-  year   = {2025},
-  note   = {Course project, School of AI, Shanghai Jiao Tong University}
-}
-```
